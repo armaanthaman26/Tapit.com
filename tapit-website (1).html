@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tap It - Smarter Networking</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; color:#052637; }
+    .container { max-width:1100px; margin:0 auto; padding:28px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:12px 0; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:10px; }
+    .logo-placeholder { width:52px; height:52px; border-radius:8px; background: linear-gradient(180deg,#e6f9fa,#dff5f6); display:flex; align-items:center; justify-content:center; color:#00C2D9; font-weight:700; }
+    nav a { margin-left:14px; text-decoration:none; color:#052637; font-weight:500; }
+    .cta { background:#00C2D9; color:white; padding:10px 14px; border-radius:999px; text-decoration:none; }
+    .hero { display:flex; flex-wrap:wrap; gap:28px; align-items:center; padding:36px 0; }
+    .hero-left { flex:1; min-width:280px; }
+    .card-mock { width:320px; height:180px; border-radius:14px; background:linear-gradient(135deg,#111827,#374151); color:white; padding:20px; box-shadow:0 10px 30px rgba(2,6,23,0.5); display:flex; flex-direction:column; justify-content:center; align-items:center; }
+    section { padding:28px 0; border-top:1px solid rgba(0,0,0,0.04); }
+    .grid { display:grid; gap:18px; }
+    .three { grid-template-columns:repeat(3,1fr); }
+    .four { grid-template-columns:repeat(4,1fr); }
+    .feature, .price, .team-member { background:white; padding:18px; border-radius:10px; border:1px solid rgba(0,0,0,0.04); }
+    .team-member .avatar { width:80px; height:80px; border-radius:999px; background:#F3F4F6; margin:0 auto 12px; display:flex; align-items:center; justify-content:center; color:#6B7280; font-weight:700; }
+    footer { padding:18px 0; color:#6B7280; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    @media(max-width:860px){ .three{ grid-template-columns:1fr } .four{ grid-template-columns:1fr 1fr } }
+    @media(max-width:520px){ .hero h1{ font-size:24px } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo-placeholder">TI</div>
+        <div>
+          <div style="font-weight:800">Tap It</div>
+          <div style="font-size:12px;color:#6B7280">Smarter networking. One tap.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#team">Team</a>
+        <a class="cta" href="#contact">Get Started</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left">
+        <h1>Meet Tap It — the reusable NFC business card that turns handshakes into deals.</h1>
+        <p style="color:#6B7280">Instant NFC sharing, a powerful contact dashboard, and automated follow-ups — all in one sustainable package for teams and professionals.</p>
+        <div style="margin-top:16px">
+          <a class="cta" href="#pricing">Get a Demo</a>
+          <a href="#features" style="color:#00C2D9; font-weight:700; margin-left:12px">See Features →</a>
+        </div>
+      </div>
+      <div class="card-mock">
+        <div style="font-size:11px;opacity:0.8">Reusable NFC Card</div>
+        <div style="margin-top:8px;font-size:26px;font-weight:800">Tap It</div>
+        <div style="margin-top:10px;color:rgba(255,255,255,0.8);font-size:13px">Share contact instantly • Track interactions</div>
+      </div>
+    </main>
+
+    <section id="features">
+      <h2>What Tap It Does</h2>
+      <p style="color:#6B7280">A hybrid product + software platform that makes networking measurable, repeatable, and sustainable.</p>
+      <div class="grid three" style="margin-top:12px">
+        <div class="feature"><h4 style="color:#00C2D9">Reusable NFC Card</h4><p style="color:#6B7280">Instant, contactless sharing — no apps required for recipients.</p></div>
+        <div class="feature"><h4 style="color:#00C2D9">Smart Dashboard</h4><p style="color:#6B7280">Auto-logs connections, shows interaction history, and syncs to CRMs.</p></div>
+        <div class="feature"><h4 style="color:#00C2D9">Follow-up Automation</h4><p style="color:#6B7280">AI-driven prompts and reminders to convert introductions into meetings.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p style="color:#6B7280">Simple, transparent pricing for everyone.</p>
+      <div class="grid three" style="margin-top:12px">
+        <div class="price"><div style="color:#6B7280">Starter</div><div style="font-size:24px;font-weight:700;margin-top:8px">$6</div><div style="font-size:12px;color:#6B7280">One-time per card</div></div>
+        <div class="price"><div style="color:#6B7280">Pro</div><div style="font-size:24px;font-weight:700;margin-top:8px">$0.99 / mo</div><div style="font-size:12px;color:#6B7280">Per user dashboard</div></div>
+        <div class="price"><div style="color:#6B7280">Enterprise</div><div style="font-size:24px;font-weight:700;margin-top:8px">Custom</div><div style="font-size:12px;color:#6B7280">Volume & admin pricing</div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Place Your Order</h2>
+      <form style="max-width:640px;margin-top:12px" action="mailto:hello@tapit.com" method="post" enctype="text/plain">
+        <label>Name</label>
+        <input type="text" name="name" required style="width:100%;padding:10px;margin-bottom:8px;border-radius:6px;border:1px solid #E5E7EB">
+        <label>Email</label>
+        <input type="email" name="email" required style="width:100%;padding:10px;margin-bottom:8px;border-radius:6px;border:1px solid #E5E7EB">
+        <label>Product</label>
+        <select name="product" style="width:100%;padding:10px;margin-bottom:8px;border-radius:6px;border:1px solid #E5E7EB">
+          <option value="starter">Starter - $6</option>
+          <option value="pro">Pro - $0.99/mo</option>
+        </select>
+        <label>Quantity</label>
+        <input type="number" name="quantity" min="1" value="1" style="width:100%;padding:10px;margin-bottom:8px;border-radius:6px;border:1px solid #E5E7EB">
+        <button type="submit" class="cta">Submit Order</button>
+      </form>
+    </section>
+
+    <section id="team">
+      <h2>Team</h2>
+      <div class="grid four" style="margin-top:12px">
+        <div class="team-member"><div class="avatar">AT</div><div style="font-weight:700">Armaan Thaman</div><div style="font-size:13px;color:#6B7280">Founder & CEO</div></div>
+        <div class="team-member"><div class="avatar">AA</div><div style="font-weight:700">Aarav Agarwal</div><div style="font-size:13px;color:#6B7280">CTO</div></div>
+        <div class="team-member"><div class="avatar">PJ</div><div style="font-weight:700">Parv Jain</div><div style="font-size:13px;color:#6B7280">CFO</div></div>
+        <div class="team-member"><div class="avatar">AS</div><div style="font-weight:700">Aadit Singh</div><div style="font-size:13px;color:#6B7280">Head of Sales</div></div>
+      </div>
+    </section>
+
+    <footer style="margin-top:36px">
+      <div>© 2025 Tap It. All rights reserved.</div>
+    </footer>
+  </div>
+</body>
+</html>
